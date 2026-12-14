@@ -4,8 +4,7 @@ import sys
 
 from pyspark import SparkConf, SparkContext
 
-PROJETS = {"fr", "fr.m"}  # Wikipédia FR desktop + mobile
-
+PROJETS = {"fr", "fr.m"}  
 
 def parser(ligne):
     
